@@ -1,0 +1,51 @@
+Failed to import duecredit due to No module named 'duecredit'
+visit rep 0 19:35:02
+visit rep 1 19:35:13
+visit rep 2 19:35:23
+visit rep 3 19:35:34
+visit rep 4 19:35:46
+conversion rep 0 19:36:14
+conversion rep 1 19:36:25
+conversion rep 2 19:36:37
+conversion rep 3 19:36:48
+conversion rep 4 19:36:59
+       outcome                      model    qini  qini_lo  qini_hi    auuc  auuc_lo  auuc_hi  rep_mean  rep_sd  gain10  gain30  gain50
+0        visit            S-learner logit  0.2686   0.0680   0.4601  3.2394   2.8218   3.6161    0.2712  0.0645  0.8116  2.2243  3.5365
+1        visit         S-learner LightGBM  0.2136   0.0267   0.3938  3.1845   2.7905   3.5536    0.2162  0.0528  0.8210  2.1896  3.3921
+2        visit            T-learner logit  0.2666   0.0698   0.4625  3.2375   2.8180   3.6171    0.2697  0.0687  0.7939  2.0652  3.5560
+3        visit         T-learner LightGBM  0.1367  -0.0299   0.3257  3.1076   2.7226   3.4949    0.1219  0.0397  0.6906  2.0107  3.2568
+4        visit           Uplift tree (KL) -0.0006  -0.1978   0.2022  2.9703   2.6119   3.3278    0.0170  0.0496  0.5177  1.9059  3.0602
+5        visit  Uplift random forest (KL) -0.1001  -0.2852   0.1140  2.8708   2.5142   3.2202   -0.0997  0.0212  0.4111  1.6052  2.9957
+6        visit              Causal forest  0.1236  -0.0772   0.3165  3.0945   2.7167   3.4666    0.1058  0.0801  0.5581  2.0517  3.3034
+7        visit             Response logit  0.1113  -0.0897   0.3138  3.0822   2.6708   3.4680    0.1111  0.0062  0.7907  1.9173  3.1935
+8        visit          Response LightGBM  0.1393  -0.0671   0.3324  3.1102   2.6962   3.4941    0.1396  0.0186  0.7684  1.8864  3.3062
+9   conversion            S-learner logit  0.0326  -0.0243   0.0833  0.3216   0.2165   0.4357    0.0316  0.0101  0.0665  0.1948  0.2858
+10  conversion         S-learner LightGBM  0.0198  -0.0366   0.0741  0.3088   0.2007   0.4220    0.0128  0.0158  0.0739  0.1908  0.3153
+11  conversion            T-learner logit  0.0277  -0.0246   0.0779  0.3166   0.2097   0.4280    0.0274  0.0122  0.0498  0.2195  0.2940
+12  conversion         T-learner LightGBM  0.0146  -0.0406   0.0673  0.3035   0.1918   0.4128    0.0106  0.0141  0.1110  0.1927  0.2899
+13  conversion           Uplift tree (KL) -0.0059  -0.0554   0.0408  0.2830   0.1886   0.3871   -0.0066  0.0179  0.0648  0.1793  0.2695
+14  conversion  Uplift random forest (KL)  0.0002  -0.0507   0.0504  0.2892   0.1949   0.3894   -0.0048  0.0214  0.0331  0.1444  0.3249
+15  conversion              Causal forest  0.0186  -0.0338   0.0730  0.3075   0.2018   0.4131    0.0169  0.0164  0.0710  0.2107  0.3227
+16  conversion             Response logit  0.0143  -0.0346   0.0655  0.3033   0.1840   0.4190    0.0143  0.0043  0.0841  0.1893  0.2996
+17  conversion          Response LightGBM  0.0048  -0.0444   0.0541  0.2937   0.1738   0.4132    0.0049  0.0082  0.0833  0.1641  0.3194
+
+vs Response logit
+        outcome                      model    diff      lo      hi
+0        visit            S-learner logit  0.1573 -0.0885  0.3789
+1        visit         S-learner LightGBM  0.1023 -0.1260  0.3224
+2        visit            T-learner logit  0.1553 -0.0862  0.3897
+3        visit         T-learner LightGBM  0.0254 -0.2054  0.2691
+4        visit           Uplift tree (KL) -0.1119 -0.4356  0.2063
+5        visit  Uplift random forest (KL) -0.2114 -0.5171  0.0899
+6        visit              Causal forest  0.0123 -0.2532  0.2480
+7        visit          Response LightGBM  0.0280 -0.0286  0.0848
+8   conversion            S-learner logit  0.0182 -0.0301  0.0692
+9   conversion         S-learner LightGBM  0.0055 -0.0562  0.0710
+10  conversion            T-learner logit  0.0133 -0.0450  0.0721
+11  conversion         T-learner LightGBM  0.0002 -0.0626  0.0718
+12  conversion           Uplift tree (KL) -0.0203 -0.0926  0.0549
+13  conversion  Uplift random forest (KL) -0.0141 -0.0832  0.0586
+14  conversion              Causal forest  0.0042 -0.0624  0.0803
+15  conversion          Response LightGBM -0.0096 -0.0339  0.0206
+Qini de score constante: 0.0
+$P step5_7_models.py  594.00s user 25.15s system 414% cpu 2:29.31 total

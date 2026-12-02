@@ -1,0 +1,28 @@
+[1] "visit"
+
+Best linear fit using forest predictions (on held-out data)
+as well as the mean forest prediction as regressors, along
+with one-sided heteroskedasticity-robust (HC3) SEs:
+
+                                Estimate Std. Error t value Pr(>t)    
+mean.forest.prediction          1.004084   0.056182 17.8719 <2e-16 ***
+differential.forest.prediction -0.087538   0.104023 -0.8415    0.8    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+   estimate     std.err 
+0.059089203 0.003305369 
+[1] "conversion"
+
+Best linear fit using forest predictions (on held-out data)
+as well as the mean forest prediction as regressors, along
+with one-sided heteroskedasticity-robust (HC3) SEs:
+
+                               Estimate Std. Error t value    Pr(>t)    
+mean.forest.prediction          0.98521    0.14011  7.0319 1.033e-12 ***
+differential.forest.prediction  0.17580    0.10447  1.6828   0.04621 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+    estimate      std.err 
+0.0058059004 0.0008204966 

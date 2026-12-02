@@ -1,0 +1,23 @@
+cópias original e scikit-uplift idênticas; shape: (64000, 12)
+ausentes: 0
+linhas repetidas (excedentes): 6562
+recency: 1 - 12 | history: 29.99 - 3345.93
+conversão sem visita: 0 | gasto>0 sem conversão: 0 | conversão com gasto 0: 0
+clientes com history no piso 29.99 (%): 12.42
+
+braços:
+                total  treino  teste
+segment                            
+Mens E-Mail    21307   14915   6392
+No E-Mail      21306   14914   6392
+Womens E-Mail  21387   14971   6416
+
+TREINO:
+ treatment                             0            1
+n                           14914.00000  29886.00000
+visit                           0.10775      0.16717
+conversion                      0.00483      0.01061
+spend                           0.61593      1.26303
+n_teste                      6392.00000  12808.00000
+conversoes_esperadas_teste     30.85852    135.85411
+visitas_esperadas_teste       688.74507   2141.09509

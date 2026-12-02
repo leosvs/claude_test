@@ -1,0 +1,91 @@
+outcome,model,rep,qini
+visit,S-learner logit,0,0.2705081570661939
+visit,S-learner logit,1,0.35098303919009893
+visit,S-learner logit,2,0.3157384583324062
+visit,S-learner logit,3,0.22772807381107943
+visit,S-learner logit,4,0.19127081569201357
+visit,S-learner LightGBM,0,0.15577701331706967
+visit,S-learner LightGBM,1,0.27847744094013294
+visit,S-learner LightGBM,2,0.2597254360480937
+visit,S-learner LightGBM,3,0.21223133449385922
+visit,S-learner LightGBM,4,0.17490475850055892
+visit,T-learner logit,0,0.2621909398200867
+visit,T-learner logit,1,0.35248211831531984
+visit,T-learner logit,2,0.3228635467672235
+visit,T-learner logit,3,0.22650937923420766
+visit,T-learner logit,4,0.18425626025911218
+visit,T-learner LightGBM,0,0.07872687930489917
+visit,T-learner LightGBM,1,0.1649929810173853
+visit,T-learner LightGBM,2,0.15283054446665506
+visit,T-learner LightGBM,3,0.13035788946074642
+visit,T-learner LightGBM,4,0.08236950176791664
+visit,Uplift tree (KL),0,-0.053738087849173125
+visit,Uplift tree (KL),1,0.03436228736335492
+visit,Uplift tree (KL),2,0.08104987557134638
+visit,Uplift tree (KL),3,0.02494239289458286
+visit,Uplift tree (KL),4,-0.0017454469715263293
+visit,Uplift random forest (KL),0,-0.13018114748090254
+visit,Uplift random forest (KL),1,-0.10094812247810545
+visit,Uplift random forest (KL),2,-0.08400958226376064
+visit,Uplift random forest (KL),3,-0.07609252657620538
+visit,Uplift random forest (KL),4,-0.10744556149008197
+visit,Causal forest,0,0.07743907974209589
+visit,Causal forest,1,0.09678159877735786
+visit,Causal forest,2,0.18602756652522368
+visit,Causal forest,3,0.17780530666802186
+visit,Causal forest,4,-0.008888140839491063
+visit,Response logit,0,0.11810629854781644
+visit,Response logit,1,0.10757339670451824
+visit,Response logit,2,0.11740886872676909
+visit,Response logit,3,0.1044493335430538
+visit,Response logit,4,0.10812962273759191
+visit,Response LightGBM,0,0.15653159631149605
+visit,Response LightGBM,1,0.13869717883368998
+visit,Response LightGBM,2,0.1566283484881803
+visit,Response LightGBM,3,0.11170461137771578
+visit,Response LightGBM,4,0.1344868961637581
+conversion,S-learner logit,0,0.02277232077395573
+conversion,S-learner logit,1,0.02233172791368441
+conversion,S-learner logit,2,0.028575101758577127
+conversion,S-learner logit,3,0.0402751884832902
+conversion,S-learner logit,4,0.044152364069023925
+conversion,S-learner LightGBM,0,-0.0022886810195753542
+conversion,S-learner LightGBM,1,-0.0005187442633315664
+conversion,S-learner LightGBM,2,0.03532987334462279
+conversion,S-learner LightGBM,3,0.010022965723891506
+conversion,S-learner LightGBM,4,0.021534928173418164
+conversion,T-learner logit,0,0.015107797509542184
+conversion,T-learner logit,1,0.01916987945726465
+conversion,T-learner logit,2,0.028211469404806205
+conversion,T-learner logit,3,0.027665195278087737
+conversion,T-learner logit,4,0.04667141507171098
+conversion,T-learner LightGBM,0,0.002256756668423624
+conversion,T-learner LightGBM,1,0.0028583770703573437
+conversion,T-learner LightGBM,2,0.035681932318738306
+conversion,T-learner LightGBM,3,0.004863224981267169
+conversion,T-learner LightGBM,4,0.007554677280760579
+conversion,Uplift tree (KL),0,-0.01603841360515606
+conversion,Uplift tree (KL),1,0.008380404691911208
+conversion,Uplift tree (KL),2,0.001409232506120045
+conversion,Uplift tree (KL),3,0.006603702886945166
+conversion,Uplift tree (KL),4,-0.0335823835842566
+conversion,Uplift random forest (KL),0,0.00021914468587361235
+conversion,Uplift random forest (KL),1,-0.007747057562976396
+conversion,Uplift random forest (KL),2,0.02655238318440404
+conversion,Uplift random forest (KL),3,-0.03282541584299771
+conversion,Uplift random forest (KL),4,-0.010220594838960574
+conversion,Causal forest,0,0.011934674688843065
+conversion,Causal forest,1,-0.0013328995014990058
+conversion,Causal forest,2,0.04350965657812064
+conversion,Causal forest,3,0.01574100176310006
+conversion,Causal forest,4,0.014450567381656641
+conversion,Response logit,0,0.015429219536799814
+conversion,Response logit,1,0.00810223403195586
+conversion,Response logit,2,0.01274538439037234
+conversion,Response logit,3,0.015774174749935352
+conversion,Response logit,4,0.01960275358658735
+conversion,Response LightGBM,0,0.006937195432839705
+conversion,Response LightGBM,1,0.0010412750589389261
+conversion,Response LightGBM,2,0.00964512748462586
+conversion,Response LightGBM,3,-0.0070724705922062
+conversion,Response LightGBM,4,0.013900224581792466

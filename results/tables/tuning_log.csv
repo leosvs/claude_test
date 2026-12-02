@@ -1,0 +1,85 @@
+outcome,model,params,qini,criterion
+visit,S-learner logit,{'C': 0.001},0.1960078397372767,0.1960078397372767
+visit,S-learner logit,{'C': 0.01},0.25636820543759875,0.25636820543759875
+visit,S-learner logit,{'C': 0.1},0.2658518154768294,0.2658518154768294
+visit,S-learner logit,{'C': 1},0.26191712045887594,0.26191712045887594
+visit,S-learner LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",0.23552617938109205,0.23552617938109205
+visit,S-learner LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",0.2793877826692742,0.2793877826692742
+visit,S-learner LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",0.22906029818864498,0.22906029818864498
+visit,S-learner LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",0.19889476496116715,0.19889476496116715
+visit,S-learner LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.1528354617014614,0.1528354617014614
+visit,T-learner logit,{'C': 0.001},0.2072796453630732,0.2072796453630732
+visit,T-learner logit,{'C': 0.01},0.26182739433705005,0.26182739433705005
+visit,T-learner logit,{'C': 0.1},0.2664070465615575,0.2664070465615575
+visit,T-learner logit,{'C': 1},0.26630985225267084,0.26630985225267084
+visit,T-learner LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",0.1984740696196311,0.1984740696196311
+visit,T-learner LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",0.1553162907446724,0.1553162907446724
+visit,T-learner LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",0.16353579532220555,0.16353579532220555
+visit,T-learner LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",0.0851806903836955,0.0851806903836955
+visit,T-learner LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.03138353467050381,0.03138353467050381
+visit,Uplift tree (KL),"{'depth': 2, 'leaf': 2000}",-0.09918368760817899,-0.09918368760817899
+visit,Uplift tree (KL),"{'depth': 3, 'leaf': 1000}",-0.005642970925172179,-0.005642970925172179
+visit,Uplift tree (KL),"{'depth': 3, 'leaf': 2000}",0.020428391681123932,0.020428391681123932
+visit,Uplift tree (KL),"{'depth': 4, 'leaf': 500}",0.03411204094462914,0.03411204094462914
+visit,Uplift tree (KL),"{'depth': 5, 'leaf': 1000}",-0.010353713939410814,-0.010353713939410814
+visit,Uplift random forest (KL),"{'depth': 2, 'leaf': 2000}",-0.07371197765539875,-0.07371197765539875
+visit,Uplift random forest (KL),"{'depth': 3, 'leaf': 1000}",-0.07157827829444713,-0.07157827829444713
+visit,Uplift random forest (KL),"{'depth': 3, 'leaf': 2000}",-0.06305981108731817,-0.06305981108731817
+visit,Uplift random forest (KL),"{'depth': 4, 'leaf': 500}",-0.04536319682360481,-0.04536319682360481
+visit,Uplift random forest (KL),"{'depth': 5, 'leaf': 1000}",-0.08888568788278442,-0.08888568788278442
+visit,Causal forest,"{'depth': 2, 'leaf': 2000}",-0.0009233163328740274,-0.0009233163328740274
+visit,Causal forest,"{'depth': 3, 'leaf': 1000}",0.1672112049002439,0.1672112049002439
+visit,Causal forest,"{'depth': 3, 'leaf': 2000}",-0.0009233163328740274,-0.0009233163328740274
+visit,Causal forest,"{'depth': 4, 'leaf': 500}",0.1952881223797144,0.1952881223797144
+visit,Causal forest,"{'depth': 5, 'leaf': 1000}",0.16788650384715625,0.16788650384715625
+visit,Response logit,{'C': 0.001},0.08549180748355073,-0.40618605897811144
+visit,Response logit,{'C': 0.01},0.10820354921836448,-0.40510340005669776
+visit,Response logit,{'C': 0.1},0.11379030817256514,-0.40507795778019484
+visit,Response logit,{'C': 1},0.1145306846593433,-0.40507846014194204
+visit,Response LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",0.1158523967263193,-0.4085303015110884
+visit,Response LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",0.1399423273949058,-0.4062577670561946
+visit,Response LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",0.14210695361246384,-0.4054544072272813
+visit,Response LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",0.15166142635280216,-0.4052713871408844
+visit,Response LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.14449613107297976,-0.40591869691710436
+conversion,S-learner logit,{'C': 0.001},0.02929560746156971,0.02929560746156971
+conversion,S-learner logit,{'C': 0.01},0.016835183756391228,0.016835183756391228
+conversion,S-learner logit,{'C': 0.1},0.01371810493311313,0.01371810493311313
+conversion,S-learner logit,{'C': 1},0.011755847557144077,0.011755847557144077
+conversion,S-learner LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",-0.007554412298325388,-0.007554412298325388
+conversion,S-learner LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",-0.009103498908678256,-0.009103498908678256
+conversion,S-learner LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",-0.016639622834944533,-0.016639622834944533
+conversion,S-learner LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",-0.006348049484230329,-0.006348049484230329
+conversion,S-learner LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.006477036621369741,0.006477036621369741
+conversion,T-learner logit,{'C': 0.001},0.01967567566716307,0.01967567566716307
+conversion,T-learner logit,{'C': 0.01},0.014560502819089887,0.014560502819089887
+conversion,T-learner logit,{'C': 0.1},0.010007303858310156,0.010007303858310156
+conversion,T-learner logit,{'C': 1},0.00647936916701934,0.00647936916701934
+conversion,T-learner LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",-0.002720109160755631,-0.002720109160755631
+conversion,T-learner LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",-0.01442702630346231,-0.01442702630346231
+conversion,T-learner LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",-0.009722836925405504,-0.009722836925405504
+conversion,T-learner LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",-0.005496495682438666,-0.005496495682438666
+conversion,T-learner LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.01137138534867178,0.01137138534867178
+conversion,Uplift tree (KL),"{'depth': 2, 'leaf': 2000}",-0.015655803070252126,-0.015655803070252126
+conversion,Uplift tree (KL),"{'depth': 3, 'leaf': 1000}",-0.03138436247133996,-0.03138436247133996
+conversion,Uplift tree (KL),"{'depth': 3, 'leaf': 2000}",-0.02833875482216601,-0.02833875482216601
+conversion,Uplift tree (KL),"{'depth': 4, 'leaf': 500}",-0.0156614629009764,-0.0156614629009764
+conversion,Uplift tree (KL),"{'depth': 5, 'leaf': 1000}",-0.015284167571099141,-0.015284167571099141
+conversion,Uplift random forest (KL),"{'depth': 2, 'leaf': 2000}",-0.02665429104665696,-0.02665429104665696
+conversion,Uplift random forest (KL),"{'depth': 3, 'leaf': 1000}",-0.024006252483597466,-0.024006252483597466
+conversion,Uplift random forest (KL),"{'depth': 3, 'leaf': 2000}",-0.01278561206107139,-0.01278561206107139
+conversion,Uplift random forest (KL),"{'depth': 4, 'leaf': 500}",-0.02972317538203267,-0.02972317538203267
+conversion,Uplift random forest (KL),"{'depth': 5, 'leaf': 1000}",-0.02034372334838847,-0.02034372334838847
+conversion,Causal forest,"{'depth': 2, 'leaf': 2000}",-0.010219912742667411,-0.010219912742667411
+conversion,Causal forest,"{'depth': 3, 'leaf': 1000}",-0.005239533256175548,-0.005239533256175548
+conversion,Causal forest,"{'depth': 3, 'leaf': 2000}",-0.010159372516849022,-0.010159372516849022
+conversion,Causal forest,"{'depth': 4, 'leaf': 500}",-0.004496086104872009,-0.004496086104872009
+conversion,Causal forest,"{'depth': 5, 'leaf': 1000}",-0.007841005659908317,-0.007841005659908317
+conversion,Response logit,{'C': 0.001},0.015517757339812505,-0.04957399519499346
+conversion,Response logit,{'C': 0.01},0.011236342772288323,-0.04931799327308151
+conversion,Response logit,{'C': 0.1},0.008425063757744366,-0.049354677924147515
+conversion,Response logit,{'C': 1},0.007973984448327639,-0.04936884077481209
+conversion,Response LightGBM,"{'n': 40, 'leaves': 4, 'mcs': 500}",0.00037841173284121257,-0.04945027842441972
+conversion,Response LightGBM,"{'n': 80, 'leaves': 4, 'mcs': 500}",-0.0021223995648981782,-0.04946145750703414
+conversion,Response LightGBM,"{'n': 80, 'leaves': 8, 'mcs': 200}",0.0034441160266664595,-0.0495256981942845
+conversion,Response LightGBM,"{'n': 150, 'leaves': 8, 'mcs': 500}",0.005955147556955588,-0.049743222648108446
+conversion,Response LightGBM,"{'n': 150, 'leaves': 15, 'mcs': 200}",0.007142039437156578,-0.05003632713732953

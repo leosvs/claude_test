@@ -1,0 +1,20 @@
+Failed to import duecredit due to No module named 'duecredit'
+visit S-learner logit {'C': 0.1} 0.2659 19:56:25
+visit S-learner LightGBM {'n': 80, 'leaves': 4, 'mcs': 500} 0.2794 19:56:29
+visit T-learner logit {'C': 0.1} 0.2664 19:56:30
+visit T-learner LightGBM {'n': 40, 'leaves': 4, 'mcs': 500} 0.1985 19:56:36
+visit Uplift tree (KL) {'depth': 4, 'leaf': 500} 0.0341 19:56:38
+visit Uplift random forest (KL) {'depth': 4, 'leaf': 500} -0.0454 19:57:28
+visit Causal forest {'depth': 4, 'leaf': 500} 0.1953 19:57:51
+visit Response logit {'C': 0.1} -0.4051 19:57:51
+visit Response LightGBM {'n': 150, 'leaves': 8, 'mcs': 500} -0.4053 19:57:55
+conversion S-learner logit {'C': 0.001} 0.0293 19:57:56
+conversion S-learner LightGBM {'n': 150, 'leaves': 15, 'mcs': 200} 0.0065 19:58:00
+conversion T-learner logit {'C': 0.001} 0.0197 19:58:00
+conversion T-learner LightGBM {'n': 150, 'leaves': 15, 'mcs': 200} 0.0114 19:58:06
+conversion Uplift tree (KL) {'depth': 5, 'leaf': 1000} -0.0153 19:58:08
+conversion Uplift random forest (KL) {'depth': 3, 'leaf': 2000} -0.0128 19:59:01
+conversion Causal forest {'depth': 4, 'leaf': 500} -0.0045 19:59:25
+conversion Response logit {'C': 0.01} -0.0493 19:59:26
+conversion Response LightGBM {'n': 40, 'leaves': 4, 'mcs': 500} -0.0495 19:59:29
+$P tune.py  735.93s user 39.31s system 411% cpu 3:08.53 total
